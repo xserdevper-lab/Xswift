@@ -166,17 +166,17 @@
   "tomorrow": {
     "ptt": null,
     "bcp": {
-      "gh95": "37.44",
-      "gh91": "37.07",
+      "gh95": "38.19",
+      "gh91": "37.82",
       "e20": "29.60",
-      "e85": "30.63",
+      "e85": "31.38",
       "ds": "39.34",
       "pds": "49.05",
       "dsb20": "32.90"
     },
     "caltex": null,
     "effectiveDate": "2026-12-03",
-    "bcpAnnouncementDate": "25/11/2569",
-    "bcpAnnouncementTime": "20:15"
+    "bcpAnnouncementDate": "02/12/2569",
+    "bcpAnnouncementTime": "20:00"
   }
 }
