@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_updated": "3 December 2026",
+  "last_updated": "4 December 2026",
   "data": {
     "ptt": {
       "oil_ptt_gl95": "47.68",
@@ -36,8 +36,8 @@
     },
     "shell": {
       "oil_shell_gl95": "-",
-      "oil_shell_gh95": "38.69",
-      "oil_shell_gh91": "38.32",
+      "oil_shell_gh95": "38.19",
+      "oil_shell_gh91": "37.82",
       "oil_shell_e20": "29.60",
       "oil_shell_e85": "-",
       "oil_shell_ds": "39.34",
@@ -47,7 +47,7 @@
       "oil_shell_gs95p": "51.84",
       "oil_shell_gs99p": "-",
       "oil_shell_gl95p": "-",
-      "oil_shell_date": "2026-12-03",
+      "oil_shell_date": "2026-12-04",
       "oil_shell_time": "05:00"
     },
     "esso": {
